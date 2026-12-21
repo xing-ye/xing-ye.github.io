@@ -14,120 +14,150 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="xyzhrrr">
-  <meta name="keywords" content="">
+  <meta name="keywords" content="Javaweb,MyBatis,Java,学习笔记">
   
-    <meta name="description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用  Maven&amp;MyBatis 目标   能够使用Maven进行项目的管理 能够完成Mybatis代理方式查询数据 能够理解Mybatis核心配置文件的配置   1，Maven Maven是专门用于管理和构建Java项目的工具，它的主要功能有：  提供了一套标准化的项目结构 提供了一套标准">
+    <meta name="description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用
+ 
+ Maven&amp;MyBatis
+ 目标
+ 
+ 
+ 能够使用Maven进行项目的管理
+ 能够完成Mybatis代理方式查询数据
+ 能够理解Mybatis核心配置文件的配置
+ 
+ 
+ 1，Maven
+ Maven是专门用于管理和构建Java项目的工具，它的主要功能有：
+ 
+ 提供了一套标准化的项目结构
+ 提供了一套标准">
 <meta property="og:type" content="article">
 <meta property="og:title" content="javaweb-04-Maven&amp;MyBatis">
-<meta property="og:url" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/index.html">
+<meta property="og:url" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/index.html">
 <meta property="og:site_name" content="也行的博客">
-<meta property="og:description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用  Maven&amp;MyBatis 目标   能够使用Maven进行项目的管理 能够完成Mybatis代理方式查询数据 能够理解Mybatis核心配置文件的配置   1，Maven Maven是专门用于管理和构建Java项目的工具，它的主要功能有：  提供了一套标准化的项目结构 提供了一套标准">
+<meta property="og:description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用
+ 
+ Maven&amp;MyBatis
+ 目标
+ 
+ 
+ 能够使用Maven进行项目的管理
+ 能够完成Mybatis代理方式查询数据
+ 能够理解Mybatis核心配置文件的配置
+ 
+ 
+ 1，Maven
+ Maven是专门用于管理和构建Java项目的工具，它的主要功能有：
+ 
+ 提供了一套标准化的项目结构
+ 提供了一套标准">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726153521381.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726153815028.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726154144488.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726154753631.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726154922337.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726155212733.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726155759621.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726160928515.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726161340796.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726161616034.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726162605394.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726162815045.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726163219682.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726163518885.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726164058589.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726164146832.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726164306480.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726164348048.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726170404545.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726170549907.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726171047324.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726171346824.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726171558786.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726171747125.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726172343933.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726172709112.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726173153576.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726173619353.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726174202898.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726174229396.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726174248050.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726174718176.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726175049876.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726175109822.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726175244826.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726182702336.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726182648891.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726182634466.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726182902961.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726192212026.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726192224914.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726192244567.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726192430371.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193105765.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193121384.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193603724.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193625229.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193121384.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193854438.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193909276.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726194703845.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726202410311.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726202858441.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726203656847.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726204849309.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726205328999.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726212621722.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726213046072.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726213305893.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726213541418.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726213857620.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726214648112.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726214636108.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726215339568.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726215946951.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726220053883.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726223216517.png">
-<meta property="og:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726221454927.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726153521381.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726153815028.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726154144488.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726154753631.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726154922337.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726155212733.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726155759621.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726160928515.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726161340796.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726161616034.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726162605394.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726162815045.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726163219682.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726163518885.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726164058589.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726164146832.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726164306480.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726164348048.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726170404545.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726170549907.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726171047324.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726171346824.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726171558786.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726171747125.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726172343933.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726172709112.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726173153576.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726173619353.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726174202898.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726174229396.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726174248050.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726174718176.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726175049876.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726175109822.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726175244826.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726182702336.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726182648891.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726182634466.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726182902961.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726192212026.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726192224914.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726192244567.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726192430371.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193105765.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193121384.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193603724.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193625229.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193121384.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193854438.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726193909276.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726194703845.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726202410311.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726202858441.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726203656847.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726204849309.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726205328999.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726212621722.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726213046072.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726213305893.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726213541418.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726213857620.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726214648112.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726214636108.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726215339568.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726215946951.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726220053883.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726223216517.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726221454927.png">
 <meta property="article:published_time" content="2022-03-30T04:29:05.000Z">
 <meta property="article:modified_time" content="2022-08-15T10:27:54.140Z">
 <meta property="article:author" content="xyzhrrr">
 <meta property="article:tag" content="Javaweb">
 <meta property="article:tag" content="MyBatis">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://example.com/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726153521381.png">
+<meta name="twitter:image" content="https://xing-ye.github.io/2022/03/30/javaweb-04-Maven-MyBatis/image-20210726153521381.png">
   
   
   <title>javaweb-04-Maven&amp;MyBatis - 也行的博客</title>
 
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4/dist/css/bootstrap.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/bootstrap@4/dist/css/bootstrap.min.css" />
 
 
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@4/github-markdown.min.css" />
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hint.css@2/hint.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/github-markdown-css@4/github-markdown.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/hint.css@2/hint.min.css" />
 
   
     
     
       
-      <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@10/styles/github-gist.min.css" />
+      <link  rel="stylesheet" href="/lib/npm/highlight.js@10/styles/github-gist.min.css" />
     
   
 
   
-    <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.css" />
+    <link  rel="stylesheet" href="/lib/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.css" />
   
 
 
 <!-- 主题依赖的图标库，不要自行修改 -->
 
-<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_ba1fz6golrf.css">
+<link rel="stylesheet" href="/lib/alifont/font_1749284_ba1fz6golrf.css">
 
 
 
-<link rel="stylesheet" href="//at.alicdn.com/t/font_1736178_lbnruvf0jn.css">
+<link rel="stylesheet" href="/lib/alifont/font_1736178_lbnruvf0jn.css">
 
 
 <link  rel="stylesheet" href="/css/main.css" />
@@ -137,7 +167,7 @@
 
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
-    var CONFIG = {"hostname":"example.com","root":"/","version":"1.8.14","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"right","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"copy_btn":true,"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","app_key":"jpiuv4pebQmTg6X0lkw4sCfo","server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml"};
+    var CONFIG = {"hostname":"xing-ye.github.io","root":"/","version":"1.8.14","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"right","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"copy_btn":true,"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","app_key":"jpiuv4pebQmTg6X0lkw4sCfo","server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml"};
   </script>
   <script  src="/js/utils.js" ></script>
   <script  src="/js/color-schema.js" ></script>
@@ -951,7 +981,7 @@ UserMapper接口，代码如下：</p>
   <div id="valine"></div>
   <script type="text/javascript">
     Fluid.utils.loadComments('#valine', function() {
-      Fluid.utils.createScript('https://cdn.jsdelivr.net/npm/valine@1/dist/Valine.min.js', function() {
+      Fluid.utils.createScript('/lib/npm/valine@1/dist/Valine.min.js', function() {
         var options = Object.assign(
           {"appId":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","appKey":"jpiuv4pebQmTg6X0lkw4sCfo","path":"window.location.pathname","placeholder":null,"avatar":"retro","meta":["nick","mail","link"],"requiredFields":[],"pageSize":10,"lang":"zh-CN","highlight":false,"recordIP":false,"serverURLs":"","emojiCDN":null,"emojiMaps":null,"enableQQ":false},
           {
@@ -1064,8 +1094,8 @@ UserMapper接口，代码如下：</p>
 
   <!-- SCRIPTS -->
   
-  <script  src="https://cdn.jsdelivr.net/npm/nprogress@0/nprogress.min.js" ></script>
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/nprogress@0/nprogress.min.css" />
+  <script  src="/lib/npm/nprogress@0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="/lib/npm/nprogress@0/nprogress.min.css" />
 
   <script>
     NProgress.configure({"showSpinner":false,"trickleSpeed":100})
@@ -1076,8 +1106,8 @@ UserMapper接口，代码如下：</p>
   </script>
 
 
-<script  src="https://cdn.jsdelivr.net/npm/jquery@3/dist/jquery.min.js" ></script>
-<script  src="https://cdn.jsdelivr.net/npm/bootstrap@4/dist/js/bootstrap.min.js" ></script>
+<script  src="/lib/npm/jquery@3/dist/jquery.min.js" ></script>
+<script  src="/lib/npm/bootstrap@4/dist/js/bootstrap.min.js" ></script>
 <script  src="/js/events.js" ></script>
 <script  src="/js/plugins.js" ></script>
 
@@ -1099,16 +1129,16 @@ UserMapper接口，代码如下：</p>
 
 
   
-    <script  src="https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.js" ></script>
+    <script  src="/lib/npm/tocbot@4/dist/tocbot.min.js" ></script>
   
   
-    <script  src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.js" ></script>
+    <script  src="/lib/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.js" ></script>
   
   
-    <script  src="https://cdn.jsdelivr.net/npm/anchor-js@4/anchor.min.js" ></script>
+    <script  src="/lib/npm/anchor-js@4/anchor.min.js" ></script>
   
   
-    <script defer src="https://cdn.jsdelivr.net/npm/clipboard@2/dist/clipboard.min.js" ></script>
+    <script defer src="/lib/npm/clipboard@2/dist/clipboard.min.js" ></script>
   
 
 
@@ -1118,7 +1148,7 @@ UserMapper接口，代码如下：</p>
 
 
 
-  <script  src="https://cdn.jsdelivr.net/npm/typed.js@2/lib/typed.min.js" ></script>
+  <script  src="/lib/npm/typed.js@2/lib/typed.min.js" ></script>
   <script>
     (function (window, document) {
       var typing = Fluid.plugins.typing;

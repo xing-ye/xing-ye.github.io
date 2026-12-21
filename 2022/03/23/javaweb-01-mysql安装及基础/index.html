@@ -14,109 +14,137 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="xyzhrrr">
-  <meta name="keywords" content="">
+  <meta name="keywords" content="Javaweb,mysql,Java,学习笔记">
   
-    <meta name="description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用 此外，此为本文所需软件下载链接,密码为1111  MySQL基础 今日目标：   完成MySQL的安装及登陆基本操作 能通过SQL对数据库进行CRUD 能通过SQL对表进行CRUD 能通过SQL对数据进行CRUD   1，数据库相关概念 以前我们做系统，数据持久化的存储采用的是文件存储。存储到文件">
+    <meta name="description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用
+ 此外，此为本文所需软件下载链接,密码为1111
+ 
+ MySQL基础
+ 今日目标：
+ 
+ 
+ 完成MySQL的安装及登陆基本操作
+ 能通过SQL对数据库进行CRUD
+ 能通过SQL对表进行CRUD
+ 能通过SQL对数据进行CRUD
+ 
+ 
+ 1，数据库相关概念
+ 以前我们做系统，数据持久化的存储采用的是文件存储。存储到文件">
 <meta property="og:type" content="article">
 <meta property="og:title" content="javaweb-01-mysql安装及基础">
-<meta property="og:url" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/index.html">
+<meta property="og:url" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/index.html">
 <meta property="og:site_name" content="也行的博客">
-<meta property="og:description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用 此外，此为本文所需软件下载链接,密码为1111  MySQL基础 今日目标：   完成MySQL的安装及登陆基本操作 能通过SQL对数据库进行CRUD 能通过SQL对表进行CRUD 能通过SQL对数据进行CRUD   1，数据库相关概念 以前我们做系统，数据持久化的存储采用的是文件存储。存储到文件">
+<meta property="og:description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用
+ 此外，此为本文所需软件下载链接,密码为1111
+ 
+ MySQL基础
+ 今日目标：
+ 
+ 
+ 完成MySQL的安装及登陆基本操作
+ 能通过SQL对数据库进行CRUD
+ 能通过SQL对表进行CRUD
+ 能通过SQL对数据进行CRUD
+ 
+ 
+ 1，数据库相关概念
+ 以前我们做系统，数据持久化的存储采用的是文件存储。存储到文件">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721185923635.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721184354001.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721185303106.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109134948046.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220222924783-57600848.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220223025128-587235464.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220220242472-524708778.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220220359609-736422950.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109140222488.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220220551145-1198958872.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109135248104.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109142704951.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109142737584.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109140955772.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109135848054.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109140423691.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109140001186.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109141325810.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181221093036851-1317238155.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181221093251250-819416425.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220222422178-61579658.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721205130231.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721212754568.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721213349761.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721214029913.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721215223872.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721215328410.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721215517293.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721215556885.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721220032047.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721220132919.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721221107014.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721223450755.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721223745490.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721224056476.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721224435251.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721224720841.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721230202814.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721230332428.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721230824097.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721231142326.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721235108267.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721235928346.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000116080.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000345349.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000521997.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000740661.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000929075.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722001333817.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722204233305.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722215838144.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722220139174.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722221534870.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722221756380.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722190508272.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722194410628.png">
-<meta property="og:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722230330366.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721185923635.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721184354001.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721185303106.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109134948046.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220222924783-57600848.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220223025128-587235464.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220220242472-524708778.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220220359609-736422950.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109140222488.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220220551145-1198958872.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109135248104.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109142704951.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109142737584.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109140955772.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109135848054.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109140423691.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109140001186.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20201109141325810.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181221093036851-1317238155.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181221093251250-819416425.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/1556823-20181220222422178-61579658.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721205130231.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721212754568.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721213349761.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721214029913.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721215223872.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721215328410.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721215517293.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721215556885.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721220032047.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721220132919.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721221107014.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721223450755.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721223745490.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721224056476.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721224435251.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721224720841.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721230202814.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721230332428.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721230824097.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721231142326.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721235108267.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721235928346.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000116080.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000345349.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000521997.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000740661.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722000929075.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722001333817.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722204233305.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722215838144.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722220139174.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722221534870.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722221756380.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722190508272.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722194410628.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210722230330366.png">
 <meta property="article:published_time" content="2022-03-23T12:42:54.000Z">
 <meta property="article:modified_time" content="2022-08-15T10:28:07.468Z">
 <meta property="article:author" content="xyzhrrr">
 <meta property="article:tag" content="Javaweb">
 <meta property="article:tag" content="mysql">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://example.com/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721185923635.png">
+<meta name="twitter:image" content="https://xing-ye.github.io/2022/03/23/javaweb-01-mysql%E5%AE%89%E8%A3%85%E5%8F%8A%E5%9F%BA%E7%A1%80/image-20210721185923635.png">
   
   
   <title>javaweb-01-mysql安装及基础 - 也行的博客</title>
 
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4/dist/css/bootstrap.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/bootstrap@4/dist/css/bootstrap.min.css" />
 
 
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@4/github-markdown.min.css" />
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hint.css@2/hint.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/github-markdown-css@4/github-markdown.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/hint.css@2/hint.min.css" />
 
   
     
     
       
-      <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@10/styles/github-gist.min.css" />
+      <link  rel="stylesheet" href="/lib/npm/highlight.js@10/styles/github-gist.min.css" />
     
   
 
   
-    <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.css" />
+    <link  rel="stylesheet" href="/lib/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.css" />
   
 
 
 <!-- 主题依赖的图标库，不要自行修改 -->
 
-<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_ba1fz6golrf.css">
+<link rel="stylesheet" href="/lib/alifont/font_1749284_ba1fz6golrf.css">
 
 
 
-<link rel="stylesheet" href="//at.alicdn.com/t/font_1736178_lbnruvf0jn.css">
+<link rel="stylesheet" href="/lib/alifont/font_1736178_lbnruvf0jn.css">
 
 
 <link  rel="stylesheet" href="/css/main.css" />
@@ -126,7 +154,7 @@
 
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
-    var CONFIG = {"hostname":"example.com","root":"/","version":"1.8.14","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"right","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"copy_btn":true,"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","app_key":"jpiuv4pebQmTg6X0lkw4sCfo","server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml"};
+    var CONFIG = {"hostname":"xing-ye.github.io","root":"/","version":"1.8.14","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"right","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"copy_btn":true,"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","app_key":"jpiuv4pebQmTg6X0lkw4sCfo","server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml"};
   </script>
   <script  src="/js/utils.js" ></script>
   <script  src="/js/color-schema.js" ></script>
@@ -1116,7 +1144,7 @@ count(*)</p>
   <div id="valine"></div>
   <script type="text/javascript">
     Fluid.utils.loadComments('#valine', function() {
-      Fluid.utils.createScript('https://cdn.jsdelivr.net/npm/valine@1/dist/Valine.min.js', function() {
+      Fluid.utils.createScript('/lib/npm/valine@1/dist/Valine.min.js', function() {
         var options = Object.assign(
           {"appId":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","appKey":"jpiuv4pebQmTg6X0lkw4sCfo","path":"window.location.pathname","placeholder":null,"avatar":"retro","meta":["nick","mail","link"],"requiredFields":[],"pageSize":10,"lang":"zh-CN","highlight":false,"recordIP":false,"serverURLs":"","emojiCDN":null,"emojiMaps":null,"enableQQ":false},
           {
@@ -1229,8 +1257,8 @@ count(*)</p>
 
   <!-- SCRIPTS -->
   
-  <script  src="https://cdn.jsdelivr.net/npm/nprogress@0/nprogress.min.js" ></script>
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/nprogress@0/nprogress.min.css" />
+  <script  src="/lib/npm/nprogress@0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="/lib/npm/nprogress@0/nprogress.min.css" />
 
   <script>
     NProgress.configure({"showSpinner":false,"trickleSpeed":100})
@@ -1241,8 +1269,8 @@ count(*)</p>
   </script>
 
 
-<script  src="https://cdn.jsdelivr.net/npm/jquery@3/dist/jquery.min.js" ></script>
-<script  src="https://cdn.jsdelivr.net/npm/bootstrap@4/dist/js/bootstrap.min.js" ></script>
+<script  src="/lib/npm/jquery@3/dist/jquery.min.js" ></script>
+<script  src="/lib/npm/bootstrap@4/dist/js/bootstrap.min.js" ></script>
 <script  src="/js/events.js" ></script>
 <script  src="/js/plugins.js" ></script>
 
@@ -1264,16 +1292,16 @@ count(*)</p>
 
 
   
-    <script  src="https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.js" ></script>
+    <script  src="/lib/npm/tocbot@4/dist/tocbot.min.js" ></script>
   
   
-    <script  src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.js" ></script>
+    <script  src="/lib/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.js" ></script>
   
   
-    <script  src="https://cdn.jsdelivr.net/npm/anchor-js@4/anchor.min.js" ></script>
+    <script  src="/lib/npm/anchor-js@4/anchor.min.js" ></script>
   
   
-    <script defer src="https://cdn.jsdelivr.net/npm/clipboard@2/dist/clipboard.min.js" ></script>
+    <script defer src="/lib/npm/clipboard@2/dist/clipboard.min.js" ></script>
   
 
 
@@ -1283,7 +1311,7 @@ count(*)</p>
 
 
 
-  <script  src="https://cdn.jsdelivr.net/npm/typed.js@2/lib/typed.min.js" ></script>
+  <script  src="/lib/npm/typed.js@2/lib/typed.min.js" ></script>
   <script>
     (function (window, document) {
       var typing = Fluid.plugins.typing;

@@ -14,83 +14,113 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="xyzhrrr">
-  <meta name="keywords" content="">
+  <meta name="keywords" content="Javaweb,JDBC,Java,学习笔记">
   
-    <meta name="description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用  JDBC 今日目标   掌握JDBC的的CRUD 理解JDBC中各个对象的作用 掌握Druid的使用   1，JDBC概述 在开发中我们使用的是java语言，那么势必要通过java语言操作数据库中的数据。这就是接下来要学习的JDBC。 1.1 JDBC概念  JDBC 就是使用Java语言操作">
+    <meta name="description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用
+ 
+ JDBC
+ 今日目标
+ 
+ 
+ 掌握JDBC的的CRUD
+ 理解JDBC中各个对象的作用
+ 掌握Druid的使用
+ 
+ 
+ 1，JDBC概述
+ 在开发中我们使用的是java语言，那么势必要通过java语言操作数据库中的数据。这就是接下来要学习的JDBC。
+ 1.1 JDBC概念
+ 
+ JDBC 就是使用Java语言操作">
 <meta property="og:type" content="article">
 <meta property="og:title" content="javaweb-03-JDBC">
-<meta property="og:url" content="http://example.com/2022/03/28/javaweb-03-JDBC/index.html">
+<meta property="og:url" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/index.html">
 <meta property="og:site_name" content="也行的博客">
-<meta property="og:description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用  JDBC 今日目标   掌握JDBC的的CRUD 理解JDBC中各个对象的作用 掌握Druid的使用   1，JDBC概述 在开发中我们使用的是java语言，那么势必要通过java语言操作数据库中的数据。这就是接下来要学习的JDBC。 1.1 JDBC概念  JDBC 就是使用Java语言操作">
+<meta property="og:description" content="本文是黑马程序员的JavaWeb基础教程的配套官方笔记，仅供学习使用
+ 
+ JDBC
+ 今日目标
+ 
+ 
+ 掌握JDBC的的CRUD
+ 理解JDBC中各个对象的作用
+ 掌握Druid的使用
+ 
+ 
+ 1，JDBC概述
+ 在开发中我们使用的是java语言，那么势必要通过java语言操作数据库中的数据。这就是接下来要学习的JDBC。
+ 1.1 JDBC概念
+ 
+ JDBC 就是使用Java语言操作">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725130537815.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725133015535.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725163745153.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725133015535.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725165156501.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725165220829.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725165349564.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725165536898.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725165657556.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725165751273.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725170004319.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725171339346.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725171635432.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725171355278.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725173444628.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725173618636.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725173648674.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725175151272.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725175131533.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725181320813.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725182352433.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725184701026.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725184817731.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725185024731.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725185320875.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725185603112.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725195756848.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725202829738.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725210432985.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725212911980.png">
-<meta property="og:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725213210091.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725130537815.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725133015535.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725163745153.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725133015535.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725165156501.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725165220829.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725165349564.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725165536898.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725165657556.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725165751273.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725170004319.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725171339346.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725171635432.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725171355278.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725173444628.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725173618636.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725173648674.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725175151272.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725175131533.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725181320813.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725182352433.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725184701026.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725184817731.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725185024731.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725185320875.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725185603112.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725195756848.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725202829738.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725210432985.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725212911980.png">
+<meta property="og:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725213210091.png">
 <meta property="article:published_time" content="2022-03-28T05:03:55.000Z">
 <meta property="article:modified_time" content="2022-08-15T10:27:59.589Z">
 <meta property="article:author" content="xyzhrrr">
 <meta property="article:tag" content="Javaweb">
 <meta property="article:tag" content="JDBC">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://example.com/2022/03/28/javaweb-03-JDBC/image-20210725130537815.png">
+<meta name="twitter:image" content="https://xing-ye.github.io/2022/03/28/javaweb-03-JDBC/image-20210725130537815.png">
   
   
   <title>javaweb-03-JDBC - 也行的博客</title>
 
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4/dist/css/bootstrap.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/bootstrap@4/dist/css/bootstrap.min.css" />
 
 
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@4/github-markdown.min.css" />
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hint.css@2/hint.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/github-markdown-css@4/github-markdown.min.css" />
+  <link  rel="stylesheet" href="/lib/npm/hint.css@2/hint.min.css" />
 
   
     
     
       
-      <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@10/styles/github-gist.min.css" />
+      <link  rel="stylesheet" href="/lib/npm/highlight.js@10/styles/github-gist.min.css" />
     
   
 
   
-    <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.css" />
+    <link  rel="stylesheet" href="/lib/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.css" />
   
 
 
 <!-- 主题依赖的图标库，不要自行修改 -->
 
-<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_ba1fz6golrf.css">
+<link rel="stylesheet" href="/lib/alifont/font_1749284_ba1fz6golrf.css">
 
 
 
-<link rel="stylesheet" href="//at.alicdn.com/t/font_1736178_lbnruvf0jn.css">
+<link rel="stylesheet" href="/lib/alifont/font_1736178_lbnruvf0jn.css">
 
 
 <link  rel="stylesheet" href="/css/main.css" />
@@ -100,7 +130,7 @@
 
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
-    var CONFIG = {"hostname":"example.com","root":"/","version":"1.8.14","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"right","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"copy_btn":true,"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","app_key":"jpiuv4pebQmTg6X0lkw4sCfo","server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml"};
+    var CONFIG = {"hostname":"xing-ye.github.io","root":"/","version":"1.8.14","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"right","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"copy_btn":true,"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","app_key":"jpiuv4pebQmTg6X0lkw4sCfo","server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml"};
   </script>
   <script  src="/js/utils.js" ></script>
   <script  src="/js/color-schema.js" ></script>
@@ -846,7 +876,7 @@ SQL语句执行对象是我们一会重点要进行讲解的，它可以防止SQ
   <div id="valine"></div>
   <script type="text/javascript">
     Fluid.utils.loadComments('#valine', function() {
-      Fluid.utils.createScript('https://cdn.jsdelivr.net/npm/valine@1/dist/Valine.min.js', function() {
+      Fluid.utils.createScript('/lib/npm/valine@1/dist/Valine.min.js', function() {
         var options = Object.assign(
           {"appId":"it02tLy36IScsYFCYoE2X1gT-gzGzoHsz","appKey":"jpiuv4pebQmTg6X0lkw4sCfo","path":"window.location.pathname","placeholder":null,"avatar":"retro","meta":["nick","mail","link"],"requiredFields":[],"pageSize":10,"lang":"zh-CN","highlight":false,"recordIP":false,"serverURLs":"","emojiCDN":null,"emojiMaps":null,"enableQQ":false},
           {
@@ -959,8 +989,8 @@ SQL语句执行对象是我们一会重点要进行讲解的，它可以防止SQ
 
   <!-- SCRIPTS -->
   
-  <script  src="https://cdn.jsdelivr.net/npm/nprogress@0/nprogress.min.js" ></script>
-  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/nprogress@0/nprogress.min.css" />
+  <script  src="/lib/npm/nprogress@0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="/lib/npm/nprogress@0/nprogress.min.css" />
 
   <script>
     NProgress.configure({"showSpinner":false,"trickleSpeed":100})
@@ -971,8 +1001,8 @@ SQL语句执行对象是我们一会重点要进行讲解的，它可以防止SQ
   </script>
 
 
-<script  src="https://cdn.jsdelivr.net/npm/jquery@3/dist/jquery.min.js" ></script>
-<script  src="https://cdn.jsdelivr.net/npm/bootstrap@4/dist/js/bootstrap.min.js" ></script>
+<script  src="/lib/npm/jquery@3/dist/jquery.min.js" ></script>
+<script  src="/lib/npm/bootstrap@4/dist/js/bootstrap.min.js" ></script>
 <script  src="/js/events.js" ></script>
 <script  src="/js/plugins.js" ></script>
 
@@ -994,16 +1024,16 @@ SQL语句执行对象是我们一会重点要进行讲解的，它可以防止SQ
 
 
   
-    <script  src="https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.js" ></script>
+    <script  src="/lib/npm/tocbot@4/dist/tocbot.min.js" ></script>
   
   
-    <script  src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.js" ></script>
+    <script  src="/lib/npm/@fancyapps/fancybox@3/dist/jquery.fancybox.min.js" ></script>
   
   
-    <script  src="https://cdn.jsdelivr.net/npm/anchor-js@4/anchor.min.js" ></script>
+    <script  src="/lib/npm/anchor-js@4/anchor.min.js" ></script>
   
   
-    <script defer src="https://cdn.jsdelivr.net/npm/clipboard@2/dist/clipboard.min.js" ></script>
+    <script defer src="/lib/npm/clipboard@2/dist/clipboard.min.js" ></script>
   
 
 
@@ -1013,7 +1043,7 @@ SQL语句执行对象是我们一会重点要进行讲解的，它可以防止SQ
 
 
 
-  <script  src="https://cdn.jsdelivr.net/npm/typed.js@2/lib/typed.min.js" ></script>
+  <script  src="/lib/npm/typed.js@2/lib/typed.min.js" ></script>
   <script>
     (function (window, document) {
       var typing = Fluid.plugins.typing;
