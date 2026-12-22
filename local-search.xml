@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>在线工具导航</title>
+    <link href="/tools/"/>
+    <url>/tools/</url>
+    <content type="html"><![CDATA[在线工具导航
+精选 40 个免安装的浏览器端工具，打开浏览器即可使用，覆盖 6 个分类。
+图片与媒体工具：
+Squoosh - 浏览器内图片压缩与格式转换工具，原由 GoogleChromeLabs 出品。
+SVGOMG - SVGO 的网页界面，适合在上线前优化 SVG 文件。
+Photopea - 高级浏览器端图像编辑器，支持 PSD、矢量与位图工作流。
+Excalidraw - 手绘风格的图表与协作白板。
+tldraw - 面向网页的白板与绘图应用。
+Kapwing - 面向创作者的浏览器端媒体编辑工具合集。
+EzGIF - 老牌在线 GIF 工具箱：编辑、转换、调整尺寸、裁剪与优化。
+开发者工具：
+CyberChef - 网络版「瑞士军刀」，用于编码、解码、加密、压缩与数据转换。
+StackBlitz - 基于浏览器的 Web 应用开发环境。
+CodePen - 前端代码演练场，用于 HTML、CSS 与 JavaScript 实验。
+JSFiddle - 轻量级在线编辑器，用于测试 JavaScript、CSS 和 HTML 代码片段。
+Regex101 - 正则表达式测试工具，提供解释、示例与多种语言风格支持。
+Bundlephobia - 安装依赖前分析 npm 包的体积影响。
+Can I use - 查询现代 Web 平台特性的浏览器支持情况表。
+Mermaid Live Editor - 在浏览器中直接创建和预览 Mermaid 图表。
+Crontab Guru - 人类可读的 cron 定时表达式编辑器与解释器。
+JSON Editor Online - 在浏览器中查看、格式化、对比和编辑 JSON 文档。
+设计与创意工具：
+Figma - 运行在浏览器中的协作式界面设计平台。
+Penpot - 开源的团队设计与原型平台。
+Canva - 浏览器端设计工具，用于制作演示文稿、社交图片与营销素材。
+Coolors - 面向设计师和创作者的配色方案生成器。
+CSS Gradient - 可视化 CSS 渐变生成器，可直接复制生成的代码。
+Haikei - 生成 SVG 背景、色块、波浪等视觉素材。
+Iconify - 在一个浏览器界面中搜索上千套图标集。
+Heroicons - Tailwind CSS 团队打造的手绘风格 SVG 图标库。
+写作与文档：
+Hemingway Editor - 浏览器端写作清晰度检查工具。
+Dillinger - 在线 Markdown 编辑器，支持预览与导出。
+StackEdit - 支持同步选项的浏览器端 Markdown 编辑器。
+Carbon - 生成并导出精美的代码截图。
+Shields.io - 为 GitHub README、文档和项目页生成徽章。
+数据、安全与诊断：
+PageSpeed Insights - 分析网页性能与 Core Web Vitals。
+Lighthouse - 针对性能、无障碍、SEO 与最佳实践的网页质量审计工具。
+SSL Labs SSL Test - 对公开网站进行深入的 TLS/SSL 配置分析。
+Security Headers - 检查网站的 HTTP 安全响应头。
+DNS Checker - 全球 DNS 传播与解析查询工具。
+Webhook.site - 检查传入的 Webhook、HTTP 请求与回调。
+工具导航与发现：
+AlternativeTo - 社区驱动的软件与网页应用替代品目录。
+Product Hunt - 新软件产品的发布与发现平台。
+There is an AI for That - 面向 AI 工具的大型发现目录。
+Tiny Startups - 小型产品、独立工具与微 SaaS 项目的发现列表。]]></content>
+    <categories>
+      <category>工具导航</category>
+    </categories>
+  </entry>
+  <entry>
     <title>SpringMVC_01</title>
     <link href="/2022/08/29/SpringMVC-01/"/>
     <url>/2022/08/29/SpringMVC-01/</url>
